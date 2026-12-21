@@ -54,13 +54,7 @@ After unzipping the project folder named 10278366 open this folder in VisualStud
 
 ### 3. Login
 
-Of course you can register new user.
-However:
-
-- if you would like to login as a regular user - username: daniel + password: daniel123
-- if you would like to login as an admin - username: dan + password: dan123
-
-remeber! Username and Password are case-sensitive
+Register a new test account using the application. For administrator demonstrations, request a temporary test account from the repository owner. Never use production credentials or real personal data.
 
 ## Features
 
