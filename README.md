@@ -20,17 +20,7 @@ EventEase is an academic full-stack application exploring how local event discov
 
 The Express application separates server startup from application configuration. Routes, controllers, middleware and data access objects (DAOs) provide distinct responsibilities between the HTTP interface and persistence layer.
 
-```mermaid
-flowchart LR
-    U[User] --> F[React and Vite frontend]
-    F --> M[Leaflet map]
-    F --> A[Express API]
-    A --> R[Routes and middleware]
-    R --> C[Controllers]
-    C --> D[Data access objects]
-    D --> DB[(Application SQLite)]
-    R --> S[(Session SQLite)]
-```
+![System architecture diagram — EventTicketSellingAndEventLocator](architecture.svg)
 
 ### API boundaries
 
